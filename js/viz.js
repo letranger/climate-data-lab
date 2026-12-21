@@ -72,9 +72,9 @@ function render() {
   d.cols.forEach(c => box.appendChild(CDL.makeChip(c, { used: store.ys.includes(c), addLabel: store.ys.includes(c) ? "拿掉" : "畫它", onAdd: addY })));
   if (xcol) {
     const xs = $(".xsel", el);
-    xs.innerHTML = `<option value="Year">年份（原課程的做法）</option>` + d.cols.map(c => `<option value="${esc(c)}">${esc(zh(c))}（延伸）</option>`).join("");
+    xs.innerHTML = `<option value="Year">年份（預設）</option>` + d.cols.map(c => `<option value="${esc(c)}">${esc(zh(c))}（延伸）</option>`).join("");
     xs.value = store.x;
-    $(".xnote", el).textContent = store.x === "Year" ? "" : "延伸玩法：原課程的散布圖 X 軸都是年份。這裡改成拿一個欄位當 X，看看兩個欄位之間的關係。";
+    $(".xnote", el).textContent = store.x === "Year" ? "" : "延伸玩法：散布圖的 X 軸預設是年份。這裡改成拿一個欄位當 X，看看兩個欄位之間的關係。";
   }
   // 標籤
   const body = $(".zone-body", zone); body.innerHTML = "";

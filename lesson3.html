@@ -29,14 +29,14 @@
   <h1>匯入上次整理好的 CSV <small>約 5 分鐘</small></h1>
   <p class="lead">先把上一課的資料拿回來：上傳你在第二課存下來的檔案（檔名是 <code>my_brazil_climate_data.csv</code>）。</p>
   <div id="loader"></div>
-  <div class="stop" data-slides="P47–P48"><ul><li>做到這裡時讓老師知道，等老師介紹下一段再繼續。</li></ul></div>
+  <div class="stop" data-slides="P6–P7"><ul><li>做到這裡時讓老師知道，等老師介紹下一段再繼續。</li></ul></div>
   <div class="nav-row"><span></span><button class="btn next" data-goto="2">下一步：折線圖 ▶</button></div>
 </section>
 
 <!-- ───────── 折線圖 ───────── -->
 <section class="panel" data-panel="2">
   <h1>折線圖 <small>約 20 分鐘</small></h1>
-  <div class="stop compact" data-slides="P49" data-ws="作業7"><ul><li>折線圖適合呈現什麼目的、什麼類型的資料？你以前在哪裡用過折線圖？</li></ul></div>
+  <div class="stop compact" data-slides="P8" data-ws="作業7"><ul><li>折線圖適合呈現什麼目的、什麼類型的資料？你以前在哪裡用過折線圖？</li></ul></div>
   <p class="lead">折線圖的 X 軸放時間（年份），Y 軸放你選的欄位，把每一年的點連成一條線，很適合看資料隨時間怎麼變化。把欄位拖到 Y 軸（或按「畫它」）就會畫出來。</p>
   <div class="callout">
     <b>依序做：</b>①先把三個欄位<b>各自</b>畫成一張折線圖 → ②把兩個欄位放在<b>同一張</b>圖，加上標題、軸名稱 → ③發現數字大小差太多時，把兩個欄位<b>正規化</b> → ④把<b>三個</b>欄位都正規化放在一起。左邊的清單會自動打勾。
@@ -47,7 +47,7 @@
     <p><b>正規化（normalize）</b>就是把每一欄的範圍換成 0～1：（數值 − 最小值）÷（最大值 − 最小值）。數字變了，也損失一點精確度，但每一年是升是降的關係不變，就能把不同大小的資料放在一起比較趨勢。</p>
   </details>
   <div id="lineBuilder"></div>
-  <div class="stop" data-slides="P51" data-ws="作業7">
+  <div class="stop" data-slides="P10" data-ws="作業7">
     <ul>
       <li>和同學分享你的折線圖：一個欄位畫成折線圖，看得出它這幾十年怎麼變嗎？</li>
       <li>兩個欄位放在同一張圖、數字大小差很多時，會發生什麼事？正規化之後，看到了什麼原本看不到的？</li>
@@ -59,11 +59,11 @@
 <!-- ───────── 散布圖 ───────── -->
 <section class="panel" data-panel="3">
   <h1>散布圖 <small>約 10 分鐘</small></h1>
-  <div class="stop compact" data-slides="P50" data-ws="作業7"><ul><li>散布圖適合呈現什麼目的、什麼類型的資料？和折線圖有什麼不同？</li></ul></div>
+  <div class="stop compact" data-slides="P9" data-ws="作業7"><ul><li>散布圖適合呈現什麼目的、什麼類型的資料？和折線圖有什麼不同？</li></ul></div>
   <p class="lead">散布圖的做法和折線圖幾乎一樣，你會發現圖很眼熟，只是每一個點都是分開的，沒有連起來。</p>
   <div class="callout"><b>依序做：</b>①把三個欄位各自畫成散布圖 → ②這次自己來：把三個欄位正規化，畫成同一張散布圖。</div>
   <div id="scatterBuilder"></div>
-  <div class="stop" data-slides="P52" data-ws="作業7">
+  <div class="stop" data-slides="P11" data-ws="作業7">
     <ul>
       <li>和小組分享你的散布圖：同一個欄位畫成散布圖和折線圖，看到的有什麼不一樣？哪一種比較容易看出趨勢？哪一種比較容易發現特別的年份？</li>
       <li>三個欄位正規化放在同一張散布圖，好讀嗎？點太多的時候，你怎麼讓它比較好讀？（換顏色？少放一欄？）</li>
@@ -90,7 +90,7 @@
 <section class="panel" data-panel="5">
   <h1>和同學分享你的發現 <small>約 10 分鐘</small></h1>
   <p class="lead">討論你們的圖表，分享你從資料裡發現了什麼故事。也聊聊你為什麼做了這些視覺上的選擇：為什麼選這組顏色？你的資料比較適合折線圖還是散布圖？</p>
-  <div class="stop" data-slides="P53" data-ws="作業7">
+  <div class="stop" data-slides="P12" data-ws="作業7">
     <ul>
       <li>你在彼此的資料中看到哪些模式？這些模式和你預期的一樣嗎？</li>
       <li>你的圖表讓你對氣候產生了哪些新的問題？</li>
@@ -114,9 +114,9 @@
 <script src="lib/chart.umd.min.js?v=20261011171038"></script>
 <script src="data/indicators-zh.js?v=20261017210000"></script>
 <script src="js/example-data.js?v=20261011171038"></script>
-<script src="js/core.js?v=20261017210000"></script>
-<script src="js/wide.js?v=202610220838"></script>
-<script src="js/viz.js?v=20261017213000"></script>
+<script src="js/core.js?v=202612211900"></script>
+<script src="js/wide.js?v=202612211900"></script>
+<script src="js/viz.js?v=202612211900"></script>
 <script src="js/lesson3.js?v=20261011171038"></script>
 </body>
 </html>

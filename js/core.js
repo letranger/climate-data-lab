@@ -583,7 +583,7 @@ function initPage() {
   const ln = $("#lessonNav");
   if (ln) {
     const cur = String(ln.dataset.current || "");
-    const pages = [[2, "第 2 課"], [3, "第 3 課"], [4, "第 4 課"], [5, "第 5 課（其他國家）"], ["5tw", "第 5 課（臺灣）"]];
+    const pages = [[2, "第二課"], [3, "第三課"], [4, "第四課"], [5, "第五課（其他國家）"], ["5tw", "第五課（臺灣）"]];
     ln.innerHTML = `<a href="index.html" class="${cur ? "" : "on"}">首頁</a>` + pages.map(([n, t]) => `<a href="lesson${n}.html" class="${String(n) === cur ? "on" : ""}">${t}</a>`).join("");
   }
   const nm = $("#studentName");

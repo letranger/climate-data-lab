@@ -23,42 +23,42 @@
 <main>
   <section class="hero">
     <h1>選一課開始</h1>
-    <p class="lead">原本的課程要寫 Python 程式來分析氣候資料。這個網站把第二～五課的活動都變成點選和拖拉，不會寫程式也能做，步驟和順序跟原課程一樣。</p>
+    <p class="lead">這個網站用點選和拖拉來分析氣候資料，不會寫程式也能做。第二～五課的活動都在這裡完成。</p>
     <div class="toolbar"><label>你的名字 <input type="text" id="nameInput" placeholder="例如：王小明"></label><span class="muted tiny">（姓名只存在這台電腦，會一直顯示在畫面右上角，點一下就能改）</span></div>
     <p class="muted tiny" style="margin-top:.5rem"><button class="btn small ghost" id="startOver">從頭開始：清掉這台電腦上所有課的進度和名字</button>　換人用這台電腦、或想整個重做時按這個。</p>
   </section>
 
   <div class="lesson-grid">
     <a class="lesson-card" href="lesson2.html" data-stage="explore">
-      <div class="lc-num">第 2 課</div>
+      <div class="lc-num">第二課</div>
       <h2>探索資料</h2>
       <p>認識 CSV 和資料表，自己到 HDX 下載巴西的氣候資料，整理成資料表，處理缺失資料，選出三個想研究的欄位。</p>
       <div class="lc-files"><span>需要：自己下載的 <code>climate-change_bra.csv</code></span><span>產出：<code>my_brazil_climate_data.csv</code></span></div>
       <div class="lc-prog" data-lesson="2"></div>
     </a>
     <a class="lesson-card" href="lesson3.html" data-stage="viz">
-      <div class="lc-num">第 3 課</div>
+      <div class="lc-num">第三課</div>
       <h2>將資料視覺化</h2>
       <p>上傳第二課的資料，畫折線圖、散布圖，學會正規化，換背景、顏色和標題。</p>
       <div class="lc-files"><span>需要：第二課的 <code>my_brazil_climate_data.csv</code></span><span>產出：圖表、筆記</span></div>
       <div class="lc-prog" data-lesson="3"></div>
     </a>
     <a class="lesson-card" href="lesson4.html" data-stage="ml">
-      <div class="lc-num">第 4 課</div>
+      <div class="lc-num">第四課</div>
       <h2>用機器學習預測趨勢</h2>
       <p>用線性迴歸找最佳擬合線、用支援向量迴歸（SVR）找最佳擬合曲線，預測未來 5 年。</p>
       <div class="lc-files"><span>需要：第二課的 <code>my_brazil_climate_data.csv</code></span><span>產出：預測圖、筆記</span></div>
       <div class="lc-prog" data-lesson="4"></div>
     </a>
     <a class="lesson-card" href="lesson5.html" data-stage="story">
-      <div class="lc-num">第 5 課（其他國家）</div>
+      <div class="lc-num">第五課（其他國家）</div>
       <h2>獨立資料分析專題</h2>
       <p>自己挑一個國家，下載它的資料，把第二～四課的方法全部用一次，準備第六課要說的氣候故事。</p>
       <div class="lc-files"><span>需要：自己下載的 <code>climate-change_xxx.csv</code></span><span>產出：<code>my_xxx_climate_data.csv</code>、圖表、筆記</span></div>
       <div class="lc-prog" data-lesson="5"></div>
     </a>
     <a class="lesson-card" href="lesson5tw.html" data-stage="story">
-      <div class="lc-num">第 5 課（臺灣資料）</div>
+      <div class="lc-num">第五課（臺灣資料）</div>
       <h2>獨立資料分析專題：臺灣</h2>
       <p>世界銀行沒有臺灣，我們用氣象署、農業部、能源署、台電、環境部等官方資料整理成同格式的檔案。用第二～四課的方法，探索颱風與菜價、高溫與用電、核能與排碳這類臺灣自己的題目。</p>
       <div class="lc-files"><span>需要：從本站下載的 <code>climate-change_twn.csv</code></span><span>產出：<code>my_taiwan_climate_data.csv</code>、圖表、筆記</span></div>
@@ -72,11 +72,11 @@
     <summary>給老師：使用方式與注意事項</summary>
     <ul>
       <li><b>直接打開</b>：雙擊 <code>index.html</code> 就能用，不需要安裝任何東西；也可以把整個資料夾放上任何靜態網站空間。</li>
-      <li><b>資料怎麼來</b>：和原課程一樣，第二課、第五課要學生自己到 HDX 下載 CSV 再上傳，網站不內建任何國家的資料；只有「第 5 課（臺灣資料）」例外：世界銀行沒有臺灣，所以我們用臺灣官方開放資料整理成同格式的檔案放在本站（來源見 <code>data/SOURCES-taiwan.md</code>），學生一樣要先下載再上傳。第三、四課上傳的是第二課存下的檔案；檔案不見的學生，可以下載原課程附的範例檔 <code>ex_brazil_climate_data.csv</code>。</li>
+      <li><b>資料怎麼來</b>：第二課、第五課要學生自己到 HDX 下載 CSV 再上傳，網站不內建任何國家的資料；只有「第五課（臺灣資料）」例外：世界銀行沒有臺灣，所以我們用臺灣官方開放資料整理成同格式的檔案放在本站（來源見 <code>data/SOURCES-taiwan.md</code>），學生一樣要先下載再上傳。第三、四課上傳的是第二課存下的檔案；檔案不見的學生，可以下載範例檔 <code>ex_brazil_climate_data.csv</code>。</li>
       <li><b>進度</b>：每一課的進度各自存在學生的瀏覽器裡（localStorage），關掉再打開會接著做。換電腦或用無痕視窗就不會保留。</li>
       <li><b>HDX 新版資料</b>：世界銀行在 2025 年更新後，新下載的檔案已經沒有 CO2、甲烷、溫室氣體總排放量等欄位，第一列也沒有 <code>#country+name</code> 標籤列。網站會自動處理，並在第二課提醒學生。</li>
       <li><b>和寫程式有關的部分</b>（複製 Notebook、執行程式格、填寫程式碼、匯入函式庫等）已省略，或改成點選、拖拉、勾選等類似的動作。</li>
-      <li><b>原課程沒有的功能</b>都標成「延伸」：散布圖的 X 軸換成另一個欄位、SVR 調參數、考試模式、預測超過 5 年。</li>
+      <li><b>進階功能</b>都標成「延伸」：散布圖的 X 軸換成另一個欄位、SVR 調參數、考試模式、預測超過 5 年。</li>
     </ul>
   </details>
 </main>
@@ -89,7 +89,7 @@
 <div class="toast" id="toast"></div>
 
 <script src="lib/chart.umd.min.js?v=20261011171038"></script>
-<script src="js/core.js?v=20261017210000"></script>
+<script src="js/core.js?v=202612211900"></script>
 <script>
 (() => {
   CDL.initPage();
@@ -112,7 +112,7 @@
     CDL.setName("");
     nm.value = "";
     renderProgress();
-    CDL.toast("已清掉所有進度和名字，可以從第 2 課重新開始。");
+    CDL.toast("已清掉所有進度和名字，可以從第二課重新開始。");
   });
 })();
 </script>

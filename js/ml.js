@@ -25,13 +25,13 @@ el.innerHTML = `<div class="builder">
     <div class="chart-actions"><button class="btn small dlimg">⬇ 存成圖片</button></div>
     <div class="model-info"></div>
     <div class="tryit card"></div>
-    ${extension ? `<details class="howto ext"><summary>🧪 延伸挑戰（原課程沒有，學有餘力再玩）</summary>
+    ${extension ? `<details class="howto ext"><summary>🧪 延伸挑戰（學有餘力再玩）</summary>
       <div class="ext-body">
         <div class="svr-only">
           <div class="slider-row"><span title="gamma：曲線可以彎得多細">彎曲程度 γ</span><input type="range" class="g" min="-2" max="2" step="0.1"><b class="gv"></b></div>
           <div class="slider-row"><span title="C：多努力去貼近每一個點">貼合力道 C</span><input type="range" class="c" min="-1" max="3" step="0.1"><b class="cv"></b></div>
           <div class="slider-row"><span title="epsilon：管子內的誤差不計較">容忍管寬度 ε</span><input type="range" class="e" min="0" max="0.5" step="0.01"><b class="ev"></b></div>
-          <div class="muted tiny">預設值就是原課程用的設定：γ=1、C=1、ε=0.1。</div>
+          <div class="muted tiny">預設值：γ=1、C=1、ε=0.1。</div>
         </div>
         <div class="toolbar">
           <label class="exam"><input type="checkbox" class="exm"> 考試模式：把最後 <input type="number" class="k" min="2" max="10"> 年藏起來當「考題」</label>
@@ -140,7 +140,7 @@ function draw() {
   info.innerHTML = h;
   $(".scl", info)?.addEventListener("click", () => { store.showScaled = !store.showScaled; save(); draw(); });
 
-  // 投影片 P66「試試看」：在 x 軸找年份，讀出線上的 y
+  // 第四課投影片 P14「試試看」：在 x 軸找年份，讀出線上的 y
   // 年份選單：從這一欄有資料的第一年，到最後一年再往後 10 年（未來的年份標「未來」）
   const tyOpts = []; for (let kk = keys[0], i = 0; i <= 10 * (mon ? 12 : 1) + keys.length * 2 && kk <= tNext(lastKey, 10 * (mon ? 12 : 1)); kk = tNext(kk), i++) tyOpts.push(kk);
   const TN = mon ? "年月" : "年份";

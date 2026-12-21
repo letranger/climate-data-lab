@@ -113,7 +113,7 @@ function mountMissing(el, { slider = true } = {}) {
       <span>刪除缺失比例 ≥ <b class="thrv"></b> 的欄位<span class="muted tiny thrnote"></span></span>
       <button class="btn primary do"></button><button class="btn ghost undo">復原</button>
     </div>
-    ${slider ? `<details class="howto ext-thr"><summary>🧪 延伸：換個門檻看看（原課程用 60%）</summary>
+    ${slider ? `<details class="howto ext-thr"><summary>🧪 延伸：換個門檻看看（預設 60%）</summary>
       <div class="toolbar"><label>門檻 <input type="range" min="40" max="90" step="5" class="thr"> <b class="thrv2"></b></label>
       <button class="btn small ghost thr60" type="button">回到 60%</button></div>
       <p class="muted tiny">拉拉看：門檻變了，下面那行「刪掉之後」的數字怎麼變？哪些欄位會被留下或刪掉？</p></details>` : ""}
@@ -152,7 +152,7 @@ function mountMissing(el, { slider = true } = {}) {
     const t = S.threshold;
     if (thr) { thr.value = t; $(".thrv2", el).textContent = t + "%"; }
     $(".thrv", el).textContent = t + "%";
-    $(".thrnote", el).textContent = t === 60 ? "" : "（你在延伸裡改過門檻，原課程用 60%）";
+    $(".thrnote", el).textContent = t === 60 ? "" : "（你在延伸裡改過門檻，預設是 60%）";
     const list = PIV.cols.map(c => ({ c, p: CDL.missingPct(PIV, c) })).sort((a, b) => b.p - a.p);
     $(".missing-list", el).innerHTML = list.map(({ c, p }) => {
       const dropped = S.dropped.includes(c), will = !dropped && p >= t, cv = coverage(c);

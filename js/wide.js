@@ -19,8 +19,8 @@ if (S.csvText && !load(S.csvText, S.fileName, { silent: true })) Object.assign(S
 function mount(el, { lesson = 2 } = {}) {
   el.innerHTML = `<div class="dropzone">
       <div class="dz-icon">📄</div>
-      <div class="dz-text"><b>把第 ${lesson} 課存下來的 <code>my_brazil_climate_data.csv</code> 拖曳到這裡</b><br>或 <label class="link">點這裡選擇檔案<input type="file" accept=".csv,text/csv" hidden></label></div>
-      <div class="dz-or">檔案不見了？先 <button class="btn small exdl" type="button">下載原課程的範例檔 ex_brazil_climate_data.csv</button>，再把它上傳到上面。</div>
+      <div class="dz-text"><b>把第${"零一二三四五六"[lesson]}課存下來的 <code>my_brazil_climate_data.csv</code> 拖曳到這裡</b><br>或 <label class="link">點這裡選擇檔案<input type="file" accept=".csv,text/csv" hidden></label></div>
+      <div class="dz-or">檔案不見了？先 <button class="btn small exdl" type="button">下載範例檔 ex_brazil_climate_data.csv</button>，再把它上傳到上面。</div>
     </div>
     <div class="wide-view"></div>`;
   CDL.bindFileDrop($(".dropzone", el), $("input", el), (text, name) => { if (load(text, name)) { save(); onChange(); render(); } });
