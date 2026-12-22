@@ -140,7 +140,7 @@ function draw() {
   info.innerHTML = h;
   $(".scl", info)?.addEventListener("click", () => { store.showScaled = !store.showScaled; save(); draw(); });
 
-  // 第四課投影片 P14「試試看」：在 x 軸找年份，讀出線上的 y
+  // 第四課投影片 P15「試試看」：在 x 軸找年份，讀出線上的 y
   // 年份選單：從這一欄有資料的第一年，到最後一年再往後 10 年（未來的年份標「未來」）
   const tyOpts = []; for (let kk = keys[0], i = 0; i <= 10 * (mon ? 12 : 1) + keys.length * 2 && kk <= tNext(lastKey, 10 * (mon ? 12 : 1)); kk = tNext(kk), i++) tyOpts.push(kk);
   const TN = mon ? "年月" : "年份";

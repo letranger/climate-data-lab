@@ -47,7 +47,7 @@ builders.push(CDL.ModelBuilder($("#linBuilder"), {
   tasks: [
     { id: "l1", label: "替三個欄位都畫出最佳擬合線", total: 3, count: count("lin-") },
     { id: "l2", label: "用最佳擬合線預測未來 5 年，畫成虛線", total: 3, count: count("lin-future-") },
-    { id: "tryit", label: "試試看：找一個年份，讀出線上的預測值（第四課投影片 P14）" },
+    { id: "tryit", label: "試試看：找一個年份，讀出線上的預測值（第四課投影片 P15）" },
   ],
 }));
 builders.push(CDL.ModelBuilder($("#svrBuilder"), {
