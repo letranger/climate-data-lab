@@ -117,4 +117,15 @@ assets/                 Day of AI 標誌、STOP 標誌、說明用圖片
 
 ## 授權
 
-改編自麻省理工學院 Day of AI™ 課程，依 CC BY-NC-SA 4.0 授權；Day of AI 標誌為麻省理工學院商標，使用前請確認符合其使用條款：https://www.dayofai.org/privacy-and-terms-of-use
+本網站改編自麻省理工學院 Day of AI™ 課程。Day of AI 課程教材採用[創用 CC 姓名標示-非商業性-相同方式分享 4.0 國際授權條款（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/)進行授權。
+
+本授權不包含使用以下商標、服務標誌或其他智慧財產權：
+
+- DAY OF AI LOGO 與其設計
+- MASSACHUSETTS INSTITUTE OF TECHNOLOGY (MIT) LOGO
+- MIT RAISE, RAISE
+- 其他麻省理工學院擁有或相關的商標與智財權。
+
+DAY OF AI 及其相關標誌為麻省理工學院之商標。版權所有。
+
+完整使用條款請參閱：https://www.dayofai.org/privacy-and-terms-of-use
